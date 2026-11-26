@@ -68,21 +68,24 @@ nav {
 
 .menu a {
   display: inline-block;
-  padding: 10px 15px;
-  border: 1px solid var(--blue-700);
+  padding: 11px 18px;
+  border: 2px solid var(--blue-700);
   border-radius: 999px;
   background: var(--surface);
   color: var(--blue-900);
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
+  box-shadow: 0 2px 0 var(--blue-100);
   transition: 0.2s ease;
 }
 
 .menu a:hover {
   background: var(--blue-700);
   color: var(--surface);
+  transform: translateY(-2px);
 }
+
 
 .menu a.active {
   background: var(--blue-900);
